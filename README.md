@@ -19,7 +19,7 @@ Our modern collection built with the latest web technologies — shadcn/ui compo
   <tr>
     <td align="center" width="50%">
       <a href="https://dashboardpack.com/theme-details/zenith-dashboard/?utm_source=github&utm_medium=readme&utm_campaign=premium-support">
-        <img src="https://dashboardpack.com/wp-content/uploads/2025/02/zenith-preview.png" alt="Zenith Dashboard — clean, minimal admin template with achromatic design" width="100%">
+        <img src="screenshots/zenith.png" alt="Zenith Dashboard — clean, minimal admin template with achromatic design" width="100%">
       </a>
       <br>
       <a href="https://dashboardpack.com/theme-details/zenith-dashboard/?utm_source=github&utm_medium=readme&utm_campaign=premium-support"><strong>Zenith Dashboard</strong></a>
@@ -28,7 +28,7 @@ Our modern collection built with the latest web technologies — shadcn/ui compo
     </td>
     <td align="center" width="50%">
       <a href="https://dashboardpack.com/theme-details/flux-dashboard/?utm_source=github&utm_medium=readme&utm_campaign=premium-support">
-        <img src="https://dashboardpack.com/wp-content/uploads/2025/02/flux-preview.png" alt="Flux Dashboard — violet gradient SaaS/startup admin template" width="100%">
+        <img src="screenshots/flux.png" alt="Flux Dashboard — violet gradient SaaS/startup admin template" width="100%">
       </a>
       <br>
       <a href="https://dashboardpack.com/theme-details/flux-dashboard/?utm_source=github&utm_medium=readme&utm_campaign=premium-support"><strong>Flux Dashboard</strong></a>
@@ -39,7 +39,7 @@ Our modern collection built with the latest web technologies — shadcn/ui compo
   <tr>
     <td align="center" width="50%">
       <a href="https://dashboardpack.com/theme-details/ember-dashboard/?utm_source=github&utm_medium=readme&utm_campaign=premium-support">
-        <img src="https://dashboardpack.com/wp-content/uploads/2025/02/ember-preview.png" alt="Ember Dashboard — warm coral healthcare admin template" width="100%">
+        <img src="screenshots/ember.png" alt="Ember Dashboard — warm coral healthcare admin template" width="100%">
       </a>
       <br>
       <a href="https://dashboardpack.com/theme-details/ember-dashboard/?utm_source=github&utm_medium=readme&utm_campaign=premium-support"><strong>Ember Dashboard</strong></a>
@@ -48,7 +48,7 @@ Our modern collection built with the latest web technologies — shadcn/ui compo
     </td>
     <td align="center" width="50%">
       <a href="https://dashboardpack.com/theme-details/fortress-dashboard/?utm_source=github&utm_medium=readme&utm_campaign=premium-support">
-        <img src="https://dashboardpack.com/wp-content/uploads/2025/02/fortress-preview.png" alt="Fortress Dashboard — enterprise finance admin template" width="100%">
+        <img src="screenshots/fortress.png" alt="Fortress Dashboard — enterprise finance admin template" width="100%">
       </a>
       <br>
       <a href="https://dashboardpack.com/theme-details/fortress-dashboard/?utm_source=github&utm_medium=readme&utm_campaign=premium-support"><strong>Fortress Dashboard</strong></a>
@@ -59,7 +59,7 @@ Our modern collection built with the latest web technologies — shadcn/ui compo
   <tr>
     <td align="center" width="50%">
       <a href="https://dashboardpack.com/theme-details/signal-dashboard/?utm_source=github&utm_medium=readme&utm_campaign=premium-support">
-        <img src="https://dashboardpack.com/wp-content/uploads/2025/02/signal-preview.png" alt="Signal Dashboard — DevOps monitoring admin template" width="100%">
+        <img src="screenshots/signal.png" alt="Signal Dashboard — DevOps monitoring admin template" width="100%">
       </a>
       <br>
       <a href="https://dashboardpack.com/theme-details/signal-dashboard/?utm_source=github&utm_medium=readme&utm_campaign=premium-support"><strong>Signal Dashboard</strong></a>
@@ -68,7 +68,7 @@ Our modern collection built with the latest web technologies — shadcn/ui compo
     </td>
     <td align="center" width="50%">
       <a href="https://dashboardpack.com/theme-details/vault-dashboard/?utm_source=github&utm_medium=readme&utm_campaign=premium-support">
-        <img src="https://dashboardpack.com/wp-content/uploads/2025/02/vault-preview.png" alt="Vault Dashboard — investment portfolio admin template" width="100%">
+        <img src="screenshots/vault.png" alt="Vault Dashboard — investment portfolio admin template" width="100%">
       </a>
       <br>
       <a href="https://dashboardpack.com/theme-details/vault-dashboard/?utm_source=github&utm_medium=readme&utm_campaign=premium-support"><strong>Vault Dashboard</strong></a>
