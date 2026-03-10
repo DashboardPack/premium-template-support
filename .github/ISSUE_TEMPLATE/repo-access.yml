@@ -1,0 +1,55 @@
+name: Repository Access Request
+description: Request access to a private template repository after purchase
+title: "[Access] "
+labels: ["access-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        After purchasing a premium template, you can request access to its private GitHub repository for updates and source code. We'll verify your purchase and grant access within 1-2 business days.
+  - type: dropdown
+    id: template
+    attributes:
+      label: Template
+      description: Which template did you purchase?
+      options:
+        - Zenith Dashboard (Next.js)
+        - Flux Dashboard (Next.js)
+        - Ember Dashboard (Next.js)
+        - Fortress Dashboard (Next.js)
+        - Signal Dashboard (Next.js)
+        - Vault Dashboard (Next.js)
+        - Zenith Dashboard (Laravel)
+        - Apex Dashboard (Laravel)
+        - Signal Dashboard (Laravel)
+        - ArchitectUI HTML Pro
+        - ArchitectUI React Pro
+        - ArchitectUI Angular Pro
+        - ArchitectUI Vue Pro
+        - Admindek
+        - Adminty
+        - Kero
+        - Fiori
+        - TailPanel
+        - Finance SaaS Dashboard
+        - Analytic Dashboard
+        - Cryptocurrency Dashboard
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: email
+    attributes:
+      label: Purchase Email
+      description: The email address used for the purchase (or order number).
+      placeholder: your@email.com or order #12345
+    validations:
+      required: true
+  - type: input
+    id: github
+    attributes:
+      label: GitHub Username
+      description: Your GitHub username to grant repository access to.
+      placeholder: e.g., johndoe
+    validations:
+      required: true

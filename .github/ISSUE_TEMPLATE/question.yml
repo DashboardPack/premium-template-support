@@ -1,0 +1,39 @@
+name: Question
+description: Ask a question about setup, customization, or integration
+title: "[Question] "
+labels: ["question"]
+body:
+  - type: dropdown
+    id: template
+    attributes:
+      label: Template
+      description: Which template is this about?
+      options:
+        - Zenith Dashboard (Next.js)
+        - Flux Dashboard (Next.js)
+        - Ember Dashboard (Next.js)
+        - Fortress Dashboard (Next.js)
+        - Signal Dashboard (Next.js)
+        - Vault Dashboard (Next.js)
+        - Zenith Dashboard (Laravel)
+        - Apex Dashboard (Laravel)
+        - Signal Dashboard (Laravel)
+        - ArchitectUI HTML Pro
+        - ArchitectUI React Pro
+        - ArchitectUI Angular Pro
+        - ArchitectUI Vue Pro
+        - Admindek
+        - Adminty
+        - Kero
+        - Fiori
+        - TailPanel
+        - General / Multiple Templates
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Your Question
+      description: What would you like to know?
+    validations:
+      required: true

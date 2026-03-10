@@ -1,0 +1,47 @@
+name: Feature Request
+description: Suggest a new feature or improvement for a premium template
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: template
+    attributes:
+      label: Template
+      description: Which template is this for?
+      options:
+        - Zenith Dashboard (Next.js)
+        - Flux Dashboard (Next.js)
+        - Ember Dashboard (Next.js)
+        - Fortress Dashboard (Next.js)
+        - Signal Dashboard (Next.js)
+        - Vault Dashboard (Next.js)
+        - Zenith Dashboard (Laravel)
+        - Apex Dashboard (Laravel)
+        - Signal Dashboard (Laravel)
+        - ArchitectUI HTML Pro
+        - ArchitectUI React Pro
+        - ArchitectUI Angular Pro
+        - ArchitectUI Vue Pro
+        - Admindek
+        - Adminty
+        - Kero
+        - Fiori
+        - TailPanel
+        - All Templates
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Feature Description
+      description: Describe the feature or improvement you'd like to see.
+    validations:
+      required: true
+  - type: textarea
+    id: usecase
+    attributes:
+      label: Use Case
+      description: How would this feature help you? What problem does it solve?
+    validations:
+      required: false
