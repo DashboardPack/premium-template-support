@@ -28,7 +28,7 @@ Our modern collection built with the latest web technologies — shadcn/ui compo
     </td>
     <td align="center" width="50%">
       <a href="https://dashboardpack.com/theme-details/flux-dashboard/?utm_source=github&utm_medium=readme&utm_campaign=premium-support">
-        <img src="screenshots/flux.png" alt="Flux Dashboard — violet gradient SaaS/startup admin template" width="100%">
+        <img src="screenshots/flux.webp" alt="Flux Dashboard — violet gradient SaaS/startup admin template" width="100%">
       </a>
       <br>
       <a href="https://dashboardpack.com/theme-details/flux-dashboard/?utm_source=github&utm_medium=readme&utm_campaign=premium-support"><strong>Flux Dashboard</strong></a>
@@ -39,7 +39,7 @@ Our modern collection built with the latest web technologies — shadcn/ui compo
   <tr>
     <td align="center" width="50%">
       <a href="https://dashboardpack.com/theme-details/ember-dashboard/?utm_source=github&utm_medium=readme&utm_campaign=premium-support">
-        <img src="screenshots/ember.png" alt="Ember Dashboard — warm coral healthcare admin template" width="100%">
+        <img src="screenshots/ember.webp" alt="Ember Dashboard — warm coral healthcare admin template" width="100%">
       </a>
       <br>
       <a href="https://dashboardpack.com/theme-details/ember-dashboard/?utm_source=github&utm_medium=readme&utm_campaign=premium-support"><strong>Ember Dashboard</strong></a>
